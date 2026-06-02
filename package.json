@@ -4,6 +4,6 @@
   "description": "美东十一日旅行行程指南",
   "private": true,
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node dev-server.js"
   }
 }
