@@ -1,0 +1,9 @@
+{
+  "name": "nyc-travel-guide",
+  "version": "1.0.0",
+  "description": "美东十一日旅行行程指南",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
